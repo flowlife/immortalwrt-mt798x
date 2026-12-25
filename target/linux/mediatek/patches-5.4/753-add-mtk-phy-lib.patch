@@ -1,0 +1,7 @@
+--- a/drivers/net/phy/Makefile
++++ b/drivers/net/phy/Makefile
+@@ -118,3 +118,4 @@ obj-$(CONFIG_XILINX_GMII2RGMII) += xilin
+ obj-$(CONFIG_MT753X_GSW)        += mtk/mt753x/
+ obj-$(CONFIG_RTL8367S_GSW)	+= rtk/
+ 
++obj-$(CONFIG_MEDIATEK_GE_PHY)	+= mtk-phy-lib.o
